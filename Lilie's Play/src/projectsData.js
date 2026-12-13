@@ -82,9 +82,13 @@ export const projects = [
     description: "A Mobible app for tailors to store customer measurements, order details also verify payments.",
     tech: ["React Native", "Supabase", "bonno"],
     image: "/stitchLog.jpg",
-  
-   
-    
+  },
+  {
+    id: 9,
+    title: "Lily Tape",
+    description: "A Music Streaming App that allows users to play songs from Youtube, Telegram and Spotify. Users can listen along with friends in a shared room.",
+    tech: ["TypeScript", "Electron"],
+    image: "/LilyTape.jpg",
   },
 ];
 

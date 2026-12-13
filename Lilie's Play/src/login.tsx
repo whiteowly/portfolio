@@ -29,7 +29,6 @@ function Login() {
         <button type="button" aria-label="Toggle theme" className="theme-toggle" onClick={() => setDark(!dark)}>{dark ? '🌙' : '☀️'}</button>
         <div className="auth-content">
           <div className="auth-left">
-            <img src="/PHOTO1.jpg" alt="Logo" className="auth-logo" />
            <ul className="social-list" aria-label="Social links">
               <li>
                 <a href="https://github.com/whiteowly" target="_blank" rel="noreferrer" aria-label="GitHub" className="social-link">
@@ -53,7 +52,7 @@ function Login() {
               </li>
             </ul>
             <div className="resume-wrap">
-              <a href="/Resume.pdf" download="Jerusalem-Resume.pdf" className="resume-btn" aria-label="Download resume">Download Resume</a>
+              <a href="/Jerusalem%20Ayalew%20Portfolio.pdf" download="Jerusalem-Ayalew-Portfolio.pdf" className="resume-btn" aria-label="Download portfolio">Download Portfolio</a>
             </div>
           </div>
           <div className="auth-right">

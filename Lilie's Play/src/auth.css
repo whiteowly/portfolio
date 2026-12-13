@@ -156,8 +156,9 @@ h2 {
 }
 
 .Name-Title {
-    font-size: 60px;
-    letter-spacing: -1px;
+    font-size: clamp(56px, 11vw, 110px);
+    line-height: 1;
+    letter-spacing: -2px;
 }
 
 .subtitle {
